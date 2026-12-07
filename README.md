@@ -10,38 +10,38 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+1.First, study the given engineering drawing carefully and identify all the dimensions and
+views of the component.
+2. Draw the horizontal reference line and construct the front view using the given overall
+length of 420 mm and height of 60 mm.
 
-![image](https://user-images.githubusercontent.com/113594316/198823371-bacc7928-28aa-45dd-a652-8833f95e3ea9.png)
+<img width="301" height="547" alt="Screenshot 2026-10-23 221438" src="https://github.com/user-attachments/assets/a805d2be-8b86-4927-9fda-19535d72c72f" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3. Mark the centre point and draw the semicircular curved portion with a radius of 110 mm as
+shown in the drawing.
+4. Draw the rectangular central portion below the semicircular profile and complete the front
+view with proper visible and hidden lines.
+<img width="248" height="416" alt="Screenshot 2026-10-23 222531" src="https://github.com/user-attachments/assets/edbc7943-a7fb-43f6-815b-7a6a84450e25" />
 
-![image](https://user-images.githubusercontent.com/113594316/198823384-c72c4c0f-9650-48db-b7da-697a0f22886b.png)
+6. Next, construct the top view by drawing the central rectangular portion with the given
+dimensions of 150 mm width and 300 mm length.
+7. Draw the two semicircular end portions with a radius of 60 mm on both sides of the central
+rectangular portion.
+7.Mark the centres of the holes on both ends and draw the holes with a diameter of 40 mm
+8. Draw the central hole with a diameter of 20 mm at the specified centre position and
+complete all the required dimensions.
+<img width="161" height="162" alt="Screenshot 2026-10-23 222953" src="https://github.com/user-attachments/assets/98b7e5ff-4140-49c9-a51f-0818f877d0f3" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823390-0832a221-257e-439f-99b4-1a8beca74b56.png)
-
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
-
-![image](https://user-images.githubusercontent.com/113594316/198823401-1b79c82e-7665-4874-8135-52cbce3bb50d.png)
-
-7.	Use extrude option to convert 3D model from sketch
-
-![image](https://user-images.githubusercontent.com/113594316/198823408-d3d678f1-2247-41a2-abdd-b9a8918daef8.png)
-
-
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198823415-9d0a9454-b197-44bf-b90f-179c75602500.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
-
+10. Construct the side view using the given dimensions of 150 mm width and 110 mm height.
+Represent the hidden portions using dashed lines.
+11. Finally, draw the isometric view by projecting the front, top and side views. Complete the
+curved surface, rectangular portion and holes accurately, and darken all visible edges to
+obtain the final 3D drawing.
+SKETCHES:
+<img width="1078" height="442" alt="Screenshot 2026-11-13 181503" src="https://github.com/user-attachments/assets/441a333f-79a9-4b93-a347-c3a16bcc2645" />
 ## OUTPUT:
+<img width="1032" height="751" alt="Screenshot 2026-11-13 181433" src="https://github.com/user-attachments/assets/2863ace5-d17f-4469-9fa2-9afdcbe79259" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
